@@ -1,0 +1,36 @@
+2025-10-28 10:47:51,527 - INFO - Base de datos inicializada correctamente
+2025-10-28 10:47:51,556 - INFO - Chatbot de selección inicializado
+2025-10-28 10:47:52,731 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.5.5.95:5000
+2025-10-28 10:47:52,747 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-28 10:47:52,763 - INFO -  * Restarting with stat
+2025-10-28 10:47:53,893 - INFO - Base de datos inicializada correctamente
+2025-10-28 10:47:53,895 - INFO - Chatbot de selección inicializado
+2025-10-28 10:47:54,085 - WARNING -  * Debugger is active!
+2025-10-28 10:47:54,248 - INFO -  * Debugger PIN: 820-311-738
+2025-10-28 10:49:23,214 - INFO - 127.0.0.1 - - [28/Oct/2025 10:49:23] "GET / HTTP/1.1" 200 -
+2025-10-28 10:49:54,736 - INFO - 127.0.0.1 - - [28/Oct/2025 10:49:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-28 10:49:56,440 - INFO - 127.0.0.1 - - [28/Oct/2025 10:49:56] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-10-28 10:49:57,663 - INFO - 127.0.0.1 - - [28/Oct/2025 10:49:57] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:50:13,013 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:13] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:50:21,926 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:21] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:50:29,017 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:29] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:50:35,057 - INFO - Candidato 10858141 - Puntuación: 35 - Estado: rechazado
+2025-10-28 10:50:35,375 - INFO - Candidato web_user guardado en BD
+2025-10-28 10:50:35,622 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:35] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:50:36,037 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:36] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-10-28 10:50:59,597 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:59] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-10-28 10:51:04,745 - INFO - Conversación reiniciada para usuario: web_user
+2025-10-28 10:51:04,747 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:04] "POST /api/reiniciar/web_user HTTP/1.1" 200 -
+2025-10-28 10:51:04,983 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:04] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:51:13,192 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:13] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:51:15,621 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:15] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:51:26,575 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:26] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:51:30,183 - INFO - Candidato 10858141 - Puntuación: 15 - Estado: rechazado
+2025-10-28 10:51:30,340 - INFO - Candidato web_user guardado en BD
+2025-10-28 10:51:30,441 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:30] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:51:30,512 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:30] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-10-28 10:51:36,082 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:36] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-10-28 11:07:28,613 - INFO -  * Detected change in 'c:\\Users\\usuario\\Documents\\prueba\\instalador_chatbot.py', reloading

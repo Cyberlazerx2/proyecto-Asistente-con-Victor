@@ -1,0 +1,226 @@
+2025-10-28 10:47:51,527 - INFO - Base de datos inicializada correctamente
+2025-10-28 10:47:51,556 - INFO - Chatbot de selección inicializado
+2025-10-28 10:47:52,731 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.5.5.95:5000
+2025-10-28 10:47:52,747 - INFO - [33mPress CTRL+C to quit[0m
+2025-10-28 10:47:52,763 - INFO -  * Restarting with stat
+2025-10-28 10:47:53,893 - INFO - Base de datos inicializada correctamente
+2025-10-28 10:47:53,895 - INFO - Chatbot de selección inicializado
+2025-10-28 10:47:54,085 - WARNING -  * Debugger is active!
+2025-10-28 10:47:54,248 - INFO -  * Debugger PIN: 820-311-738
+2025-10-28 10:49:23,214 - INFO - 127.0.0.1 - - [28/Oct/2025 10:49:23] "GET / HTTP/1.1" 200 -
+2025-10-28 10:49:54,736 - INFO - 127.0.0.1 - - [28/Oct/2025 10:49:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-28 10:49:56,440 - INFO - 127.0.0.1 - - [28/Oct/2025 10:49:56] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-10-28 10:49:57,663 - INFO - 127.0.0.1 - - [28/Oct/2025 10:49:57] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:50:13,013 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:13] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:50:21,926 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:21] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:50:29,017 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:29] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:50:35,057 - INFO - Candidato 10858141 - Puntuación: 35 - Estado: rechazado
+2025-10-28 10:50:35,375 - INFO - Candidato web_user guardado en BD
+2025-10-28 10:50:35,622 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:35] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:50:36,037 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:36] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-10-28 10:50:59,597 - INFO - 127.0.0.1 - - [28/Oct/2025 10:50:59] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-10-28 10:51:04,745 - INFO - Conversación reiniciada para usuario: web_user
+2025-10-28 10:51:04,747 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:04] "POST /api/reiniciar/web_user HTTP/1.1" 200 -
+2025-10-28 10:51:04,983 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:04] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:51:13,192 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:13] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:51:15,621 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:15] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:51:26,575 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:26] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:51:30,183 - INFO - Candidato 10858141 - Puntuación: 15 - Estado: rechazado
+2025-10-28 10:51:30,340 - INFO - Candidato web_user guardado en BD
+2025-10-28 10:51:30,441 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:30] "POST /api/chat HTTP/1.1" 200 -
+2025-10-28 10:51:30,512 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:30] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-10-28 10:51:36,082 - INFO - 127.0.0.1 - - [28/Oct/2025 10:51:36] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-10-28 11:07:28,613 - INFO -  * Detected change in 'c:\\Users\\usuario\\Documents\\prueba\\instalador_chatbot.py', reloading
+2025-11-11 10:24:15,608 - INFO - Base de datos inicializada correctamente
+2025-11-11 10:24:15,641 - INFO - Chatbot de selección inicializado
+2025-11-11 10:24:16,721 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.5.5.94:5000
+2025-11-11 10:24:16,722 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-11 10:24:16,742 - INFO -  * Restarting with stat
+2025-11-11 10:24:18,570 - INFO - Base de datos inicializada correctamente
+2025-11-11 10:24:18,571 - INFO - Chatbot de selección inicializado
+2025-11-11 10:24:18,633 - WARNING -  * Debugger is active!
+2025-11-11 10:24:18,669 - INFO -  * Debugger PIN: 477-592-276
+2025-11-11 10:27:07,183 - INFO - 127.0.0.1 - - [11/Nov/2025 10:27:07] "GET / HTTP/1.1" 200 -
+2025-11-11 10:27:13,134 - INFO - 127.0.0.1 - - [11/Nov/2025 10:27:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-11 10:27:13,547 - INFO - 127.0.0.1 - - [11/Nov/2025 10:27:13] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-11-11 10:27:13,914 - INFO - 127.0.0.1 - - [11/Nov/2025 10:27:13] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:27:34,196 - INFO - 127.0.0.1 - - [11/Nov/2025 10:27:34] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:27:43,254 - INFO - 127.0.0.1 - - [11/Nov/2025 10:27:43] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:27:47,121 - INFO - 127.0.0.1 - - [11/Nov/2025 10:27:47] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:27:52,720 - INFO - Candidato 30424939 - Puntuación: 30 - Estado: rechazado
+2025-11-11 10:27:53,278 - INFO - Candidato web_user guardado en BD
+2025-11-11 10:27:53,688 - INFO - 127.0.0.1 - - [11/Nov/2025 10:27:53] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:27:54,459 - INFO - 127.0.0.1 - - [11/Nov/2025 10:27:54] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-11-11 10:28:03,964 - INFO - 127.0.0.1 - - [11/Nov/2025 10:28:03] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-11-11 10:28:05,693 - INFO - 127.0.0.1 - - [11/Nov/2025 10:28:05] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-11-11 10:28:05,745 - INFO - 127.0.0.1 - - [11/Nov/2025 10:28:05] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-11-11 10:28:07,622 - INFO - Conversación reiniciada para usuario: web_user
+2025-11-11 10:28:07,623 - INFO - 127.0.0.1 - - [11/Nov/2025 10:28:07] "POST /api/reiniciar/web_user HTTP/1.1" 200 -
+2025-11-11 10:28:07,928 - INFO - 127.0.0.1 - - [11/Nov/2025 10:28:07] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:28:16,702 - INFO - 127.0.0.1 - - [11/Nov/2025 10:28:16] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:28:20,431 - INFO - 127.0.0.1 - - [11/Nov/2025 10:28:20] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:28:21,886 - INFO - 127.0.0.1 - - [11/Nov/2025 10:28:21] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:28:24,106 - INFO - Candidato 4567891 - Puntuación: 30 - Estado: rechazado
+2025-11-11 10:28:24,310 - INFO - Candidato web_user guardado en BD
+2025-11-11 10:28:24,481 - INFO - 127.0.0.1 - - [11/Nov/2025 10:28:24] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:28:24,596 - INFO - 127.0.0.1 - - [11/Nov/2025 10:28:24] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-11-11 10:38:26,730 - INFO - Base de datos inicializada correctamente
+2025-11-11 10:38:26,731 - INFO - Chatbot de selección inicializado
+2025-11-11 10:38:27,307 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.5.5.94:5000
+2025-11-11 10:38:27,308 - INFO - [33mPress CTRL+C to quit[0m
+2025-11-11 10:38:27,339 - INFO -  * Restarting with stat
+2025-11-11 10:38:28,221 - INFO - Base de datos inicializada correctamente
+2025-11-11 10:38:28,222 - INFO - Chatbot de selección inicializado
+2025-11-11 10:38:28,267 - WARNING -  * Debugger is active!
+2025-11-11 10:38:28,285 - INFO -  * Debugger PIN: 477-592-276
+2025-11-11 10:38:38,280 - INFO - 127.0.0.1 - - [11/Nov/2025 10:38:38] "GET / HTTP/1.1" 200 -
+2025-11-11 10:38:40,626 - INFO - 127.0.0.1 - - [11/Nov/2025 10:38:40] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-11-11 10:38:40,976 - INFO - 127.0.0.1 - - [11/Nov/2025 10:38:40] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:38:41,129 - INFO - 127.0.0.1 - - [11/Nov/2025 10:38:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-11 10:38:49,200 - INFO - Procesando respuesta: usuario=web_user, paso=identificacion, respuesta='11276833'
+2025-11-11 10:38:49,409 - INFO - 127.0.0.1 - - [11/Nov/2025 10:38:49] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:38:51,710 - INFO - Procesando respuesta: usuario=web_user, paso=experiencia_ventas, respuesta='Sí'
+2025-11-11 10:38:51,711 - INFO - Mapeando respuesta: 'Sí' -> 'sí'
+2025-11-11 10:38:51,711 - INFO - Opciones disponibles: ['Sí', 'Poca experiencia', 'No']
+2025-11-11 10:38:51,712 - INFO - Encontrado mapeo directo: 'sí' -> 'si'
+2025-11-11 10:38:51,713 - INFO - Respuesta mapeada: 'Sí' -> 'si'
+2025-11-11 10:38:51,713 - INFO - Calculando puntuación para respuestas: {'experiencia_ventas': 'si'}
+2025-11-11 10:38:51,715 - INFO - Ventas: si -> +30 puntos
+2025-11-11 10:38:51,716 - INFO - Puntuación total calculada: 30/100
+2025-11-11 10:38:51,716 - INFO - Respuesta agregada: experiencia_ventas = si -> Puntuación: 30
+2025-11-11 10:38:51,716 - INFO - Siguiente paso: experiencia_ventas -> experiencia_marketing
+2025-11-11 10:38:51,876 - INFO - 127.0.0.1 - - [11/Nov/2025 10:38:51] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:38:53,606 - INFO - Procesando respuesta: usuario=web_user, paso=experiencia_marketing, respuesta='Experimentado'
+2025-11-11 10:38:53,624 - INFO - Mapeando respuesta: 'Experimentado' -> 'experimentado'
+2025-11-11 10:38:53,628 - INFO - Opciones disponibles: ['Experimentado', 'Principiante', 'Primera vez']
+2025-11-11 10:38:53,633 - INFO - Encontrado mapeo directo: 'experimentado' -> 'experimentado'
+2025-11-11 10:38:53,637 - INFO - Respuesta mapeada: 'Experimentado' -> 'experimentado'
+2025-11-11 10:38:53,645 - INFO - Calculando puntuación para respuestas: {'experiencia_ventas': 'si', 'experiencia_marketing': 'experimentado'}
+2025-11-11 10:38:53,646 - INFO - Ventas: si -> +30 puntos
+2025-11-11 10:38:53,647 - INFO - Marketing: experimentado -> +40 puntos
+2025-11-11 10:38:53,648 - INFO - Puntuación total calculada: 70/100
+2025-11-11 10:38:53,649 - INFO - Respuesta agregada: experiencia_marketing = experimentado -> Puntuación: 70
+2025-11-11 10:38:53,651 - INFO - Siguiente paso: experiencia_marketing -> disponibilidad_aprendizaje
+2025-11-11 10:38:53,814 - INFO - 127.0.0.1 - - [11/Nov/2025 10:38:53] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:38:56,288 - INFO - Procesando respuesta: usuario=web_user, paso=disponibilidad_aprendizaje, respuesta='Más de 20 horas'
+2025-11-11 10:38:56,288 - INFO - Mapeando respuesta: 'Más de 20 horas' -> 'más de 20 horas'
+2025-11-11 10:38:56,289 - INFO - Opciones disponibles: ['Menos de 10 horas', '10-20 horas', 'Más de 20 horas']
+2025-11-11 10:38:56,290 - INFO - Encontrado mapeo directo: 'más de 20 horas' -> 'mas_20_horas'
+2025-11-11 10:38:56,291 - INFO - Respuesta mapeada: 'Más de 20 horas' -> 'mas_20_horas'
+2025-11-11 10:38:56,292 - INFO - Calculando puntuación para respuestas: {'experiencia_ventas': 'si', 'experiencia_marketing': 'experimentado', 'disponibilidad_aprendizaje': 'mas_20_horas'}
+2025-11-11 10:38:56,294 - INFO - Ventas: si -> +30 puntos
+2025-11-11 10:38:56,295 - INFO - Marketing: experimentado -> +40 puntos
+2025-11-11 10:38:56,295 - INFO - Disponibilidad: mas_20_horas -> +30 puntos
+2025-11-11 10:38:56,297 - INFO - Puntuación total calculada: 100/100
+2025-11-11 10:38:56,299 - INFO - Respuesta agregada: disponibilidad_aprendizaje = mas_20_horas -> Puntuación: 100
+2025-11-11 10:38:56,300 - INFO - Último paso completado: disponibilidad_aprendizaje
+2025-11-11 10:38:56,301 - INFO - Generando resultado final - Puntuación: 100/100
+2025-11-11 10:38:56,302 - INFO - ¿Es apto? True (Puntuación: 100/100)
+2025-11-11 10:38:56,303 - INFO - Candidato 11276833 SELECCIONADO con 100/100 puntos
+2025-11-11 10:38:56,488 - INFO - Candidato web_user guardado en BD
+2025-11-11 10:38:56,601 - INFO - 127.0.0.1 - - [11/Nov/2025 10:38:56] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:38:56,663 - INFO - 127.0.0.1 - - [11/Nov/2025 10:38:56] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-11-11 10:39:13,128 - INFO - Conversación reiniciada para usuario: web_user
+2025-11-11 10:39:13,129 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:13] "POST /api/reiniciar/web_user HTTP/1.1" 200 -
+2025-11-11 10:39:13,480 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:13] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:39:17,949 - INFO - Procesando respuesta: usuario=web_user, paso=identificacion, respuesta='30424939'
+2025-11-11 10:39:18,087 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:18] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:39:19,485 - INFO - Procesando respuesta: usuario=web_user, paso=experiencia_ventas, respuesta='Poca experiencia'
+2025-11-11 10:39:19,491 - INFO - Mapeando respuesta: 'Poca experiencia' -> 'poca experiencia'
+2025-11-11 10:39:19,531 - INFO - Opciones disponibles: ['Sí', 'Poca experiencia', 'No']
+2025-11-11 10:39:19,544 - INFO - Encontrado mapeo directo: 'poca experiencia' -> 'poca_experiencia'
+2025-11-11 10:39:19,601 - INFO - Respuesta mapeada: 'Poca experiencia' -> 'poca_experiencia'
+2025-11-11 10:39:19,608 - INFO - Calculando puntuación para respuestas: {'experiencia_ventas': 'poca_experiencia'}
+2025-11-11 10:39:19,612 - INFO - Ventas: poca_experiencia -> +20 puntos
+2025-11-11 10:39:19,613 - INFO - Puntuación total calculada: 20/100
+2025-11-11 10:39:19,614 - INFO - Respuesta agregada: experiencia_ventas = poca_experiencia -> Puntuación: 20
+2025-11-11 10:39:19,616 - INFO - Siguiente paso: experiencia_ventas -> experiencia_marketing
+2025-11-11 10:39:19,797 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:19] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:39:22,421 - INFO - Procesando respuesta: usuario=web_user, paso=experiencia_marketing, respuesta='Principiante'
+2025-11-11 10:39:22,421 - INFO - Mapeando respuesta: 'Principiante' -> 'principiante'
+2025-11-11 10:39:22,422 - INFO - Opciones disponibles: ['Experimentado', 'Principiante', 'Primera vez']
+2025-11-11 10:39:22,422 - INFO - Encontrado mapeo directo: 'principiante' -> 'principiante'
+2025-11-11 10:39:22,422 - INFO - Respuesta mapeada: 'Principiante' -> 'principiante'
+2025-11-11 10:39:22,423 - INFO - Calculando puntuación para respuestas: {'experiencia_ventas': 'poca_experiencia', 'experiencia_marketing': 'principiante'}
+2025-11-11 10:39:22,423 - INFO - Ventas: poca_experiencia -> +20 puntos
+2025-11-11 10:39:22,424 - INFO - Marketing: principiante -> +20 puntos
+2025-11-11 10:39:22,424 - INFO - Puntuación total calculada: 40/100
+2025-11-11 10:39:22,424 - INFO - Respuesta agregada: experiencia_marketing = principiante -> Puntuación: 40
+2025-11-11 10:39:22,425 - INFO - Siguiente paso: experiencia_marketing -> disponibilidad_aprendizaje
+2025-11-11 10:39:22,584 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:22] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:39:24,596 - INFO - Procesando respuesta: usuario=web_user, paso=disponibilidad_aprendizaje, respuesta='10-20 horas'
+2025-11-11 10:39:24,597 - INFO - Mapeando respuesta: '10-20 horas' -> '10-20 horas'
+2025-11-11 10:39:24,597 - INFO - Opciones disponibles: ['Menos de 10 horas', '10-20 horas', 'Más de 20 horas']
+2025-11-11 10:39:24,597 - INFO - Encontrado mapeo directo: '10-20 horas' -> '10_20_horas'
+2025-11-11 10:39:24,598 - INFO - Respuesta mapeada: '10-20 horas' -> '10_20_horas'
+2025-11-11 10:39:24,598 - INFO - Calculando puntuación para respuestas: {'experiencia_ventas': 'poca_experiencia', 'experiencia_marketing': 'principiante', 'disponibilidad_aprendizaje': '10_20_horas'}
+2025-11-11 10:39:24,599 - INFO - Ventas: poca_experiencia -> +20 puntos
+2025-11-11 10:39:24,599 - INFO - Marketing: principiante -> +20 puntos
+2025-11-11 10:39:24,599 - INFO - Disponibilidad: 10_20_horas -> +20 puntos
+2025-11-11 10:39:24,600 - INFO - Puntuación total calculada: 60/100
+2025-11-11 10:39:24,601 - INFO - Respuesta agregada: disponibilidad_aprendizaje = 10_20_horas -> Puntuación: 60
+2025-11-11 10:39:24,603 - INFO - Último paso completado: disponibilidad_aprendizaje
+2025-11-11 10:39:24,606 - INFO - Generando resultado final - Puntuación: 60/100
+2025-11-11 10:39:24,611 - INFO - ¿Es apto? True (Puntuación: 60/100)
+2025-11-11 10:39:24,612 - INFO - Candidato 30424939 SELECCIONADO con 60/100 puntos
+2025-11-11 10:39:24,764 - INFO - Candidato web_user guardado en BD
+2025-11-11 10:39:24,980 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:24] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:39:25,316 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:25] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-11-11 10:39:31,639 - INFO - Conversación reiniciada para usuario: web_user
+2025-11-11 10:39:31,640 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:31] "POST /api/reiniciar/web_user HTTP/1.1" 200 -
+2025-11-11 10:39:32,025 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:32] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:39:36,731 - INFO - Procesando respuesta: usuario=web_user, paso=identificacion, respuesta='7894561'
+2025-11-11 10:39:36,863 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:36] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:39:38,529 - INFO - Procesando respuesta: usuario=web_user, paso=experiencia_ventas, respuesta='No'
+2025-11-11 10:39:38,534 - INFO - Mapeando respuesta: 'No' -> 'no'
+2025-11-11 10:39:38,536 - INFO - Opciones disponibles: ['Sí', 'Poca experiencia', 'No']
+2025-11-11 10:39:38,538 - INFO - Encontrado mapeo directo: 'no' -> 'no'
+2025-11-11 10:39:38,544 - INFO - Respuesta mapeada: 'No' -> 'no'
+2025-11-11 10:39:38,545 - INFO - Calculando puntuación para respuestas: {'experiencia_ventas': 'no'}
+2025-11-11 10:39:38,545 - INFO - Ventas: no -> +10 puntos
+2025-11-11 10:39:38,546 - INFO - Puntuación total calculada: 10/100
+2025-11-11 10:39:38,546 - INFO - Respuesta agregada: experiencia_ventas = no -> Puntuación: 10
+2025-11-11 10:39:38,546 - INFO - Siguiente paso: experiencia_ventas -> experiencia_marketing
+2025-11-11 10:39:38,705 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:38] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:39:41,879 - INFO - Procesando respuesta: usuario=web_user, paso=experiencia_marketing, respuesta='Primera vez'
+2025-11-11 10:39:41,880 - INFO - Mapeando respuesta: 'Primera vez' -> 'primera vez'
+2025-11-11 10:39:41,880 - INFO - Opciones disponibles: ['Experimentado', 'Principiante', 'Primera vez']
+2025-11-11 10:39:41,882 - INFO - Encontrado mapeo directo: 'primera vez' -> 'primera_vez'
+2025-11-11 10:39:41,882 - INFO - Respuesta mapeada: 'Primera vez' -> 'primera_vez'
+2025-11-11 10:39:41,883 - INFO - Calculando puntuación para respuestas: {'experiencia_ventas': 'no', 'experiencia_marketing': 'primera_vez'}
+2025-11-11 10:39:41,884 - INFO - Ventas: no -> +10 puntos
+2025-11-11 10:39:41,884 - INFO - Marketing: primera_vez -> +5 puntos
+2025-11-11 10:39:41,885 - INFO - Puntuación total calculada: 15/100
+2025-11-11 10:39:41,887 - INFO - Respuesta agregada: experiencia_marketing = primera_vez -> Puntuación: 15
+2025-11-11 10:39:41,888 - INFO - Siguiente paso: experiencia_marketing -> disponibilidad_aprendizaje
+2025-11-11 10:39:42,030 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:42] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:39:43,479 - INFO - Procesando respuesta: usuario=web_user, paso=disponibilidad_aprendizaje, respuesta='Menos de 10 horas'
+2025-11-11 10:39:43,479 - INFO - Mapeando respuesta: 'Menos de 10 horas' -> 'menos de 10 horas'
+2025-11-11 10:39:43,480 - INFO - Opciones disponibles: ['Menos de 10 horas', '10-20 horas', 'Más de 20 horas']
+2025-11-11 10:39:43,480 - INFO - Encontrado mapeo directo: 'menos de 10 horas' -> 'menos_10_horas'
+2025-11-11 10:39:43,480 - INFO - Respuesta mapeada: 'Menos de 10 horas' -> 'menos_10_horas'
+2025-11-11 10:39:43,481 - INFO - Calculando puntuación para respuestas: {'experiencia_ventas': 'no', 'experiencia_marketing': 'primera_vez', 'disponibilidad_aprendizaje': 'menos_10_horas'}
+2025-11-11 10:39:43,482 - INFO - Ventas: no -> +10 puntos
+2025-11-11 10:39:43,489 - INFO - Marketing: primera_vez -> +5 puntos
+2025-11-11 10:39:43,490 - INFO - Disponibilidad: menos_10_horas -> +10 puntos
+2025-11-11 10:39:43,491 - INFO - Puntuación total calculada: 25/100
+2025-11-11 10:39:43,491 - INFO - Respuesta agregada: disponibilidad_aprendizaje = menos_10_horas -> Puntuación: 25
+2025-11-11 10:39:43,499 - INFO - Último paso completado: disponibilidad_aprendizaje
+2025-11-11 10:39:43,499 - INFO - Generando resultado final - Puntuación: 25/100
+2025-11-11 10:39:43,500 - INFO - ¿Es apto? False (Puntuación: 25/100)
+2025-11-11 10:39:43,500 - INFO - Candidato 7894561 RECHAZADO con 25/100 puntos
+2025-11-11 10:39:43,670 - INFO - Candidato web_user guardado en BD
+2025-11-11 10:39:43,860 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:43] "POST /api/chat HTTP/1.1" 200 -
+2025-11-11 10:39:44,236 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:44] "GET /api/estadisticas HTTP/1.1" 200 -
+2025-11-11 10:39:51,791 - INFO - Conversación reiniciada para usuario: web_user
+2025-11-11 10:39:51,792 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:51] "POST /api/reiniciar/web_user HTTP/1.1" 200 -
+2025-11-11 10:39:52,158 - INFO - 127.0.0.1 - - [11/Nov/2025 10:39:52] "POST /api/chat HTTP/1.1" 200 -
